@@ -18,4 +18,10 @@ Empezaremos nuestra andadura intentando que el barómetro del CIS tenga más pre
 
 Este proyecto creará una herramienta sencilla para la creación de **cistorias**. Una *cistoria* es una píldora de sabiduría faćilmente compartible que permite elevar el debate político de la gente que la ingiera. 
 
+## Espejo
+
+Estos son ejemplos de cistorias avanzadas a su tiempo:
+
+* http://politikon.es/2015/04/16/grafico-ni-de-izquierdas-ni-de-derechas/
+* http://www.elespanol.com/actualidad/la-batalla-ideologica-entre-los-partidos-en-cuatro-graficos/
 
