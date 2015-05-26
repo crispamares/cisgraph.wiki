@@ -26,6 +26,6 @@ Estos son ejemplos de cistorias avanzadas a su tiempo:
 * http://www.elespanol.com/actualidad/la-batalla-ideologica-entre-los-partidos-en-cuatro-graficos/
 * http://www.elespanol.com/actualidad/asi-son-los-votantes-de-cada-partido-segun-las-cifras-del-cis/
 
-# Buenos ejemplos de otros datos, pero objetivos similares:
+### Buenos ejemplos de otros datos, pero objetivos similares:
 
 * [Cambios en Alemania](http://www.zeit.de/gesellschaft/germany-east-west-surveys.html)
