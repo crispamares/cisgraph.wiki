@@ -28,4 +28,4 @@ Estos son ejemplos de cistorias avanzadas a su tiempo:
 
 # Buenos ejemplos de otros datos, pero objetivos similares:
 
- * [http://www.zeit.de/gesellschaft/germany-east-west-surveys.html| Cambios en Alemania]
+* [Cambios en Alemania](http://www.zeit.de/gesellschaft/germany-east-west-surveys.html)
